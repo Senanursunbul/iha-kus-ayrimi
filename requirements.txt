@@ -1,0 +1,12 @@
+# PyTorch (CUDA 12.1 - NVIDIA RTX 3050 / Driver 536.52 uyumlu)
+# Kurulum: pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+torch>=2.5.1
+torchvision>=0.20.1
+numpy>=1.26.0
+pandas>=2.2.0
+pillow>=10.0.0
+opencv-python>=4.9.0
+matplotlib>=3.8.0
+scikit-learn>=1.5.0
+scikit-image>=0.24.0
+tqdm>=4.66.0
