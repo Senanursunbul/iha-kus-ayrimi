@@ -141,16 +141,17 @@ def yukleyicileri_getir(duzen="birlesik", batch_size=32, num_workers=2, seed=42)
     train_tf, eval_tf = donusumleri_getir()
 
     pin = torch.cuda.is_available()
+    kalici = num_workers > 0
     train_loader = DataLoader(
         IhaKusDataset(train_df, transform=train_tf),
-        batch_size=batch_size, shuffle=True, num_workers=num_workers, pin_memory=pin,
+        batch_size=batch_size, shuffle=True, num_workers=num_workers, pin_memory=pin, persistent_workers=kalici,
     )
     valid_loader = DataLoader(
         IhaKusDataset(valid_df, transform=eval_tf),
-        batch_size=batch_size, shuffle=False, num_workers=num_workers, pin_memory=pin,
+        batch_size=batch_size, shuffle=False, num_workers=num_workers, pin_memory=pin, persistent_workers=kalici,
     )
     test_loader = DataLoader(
         IhaKusDataset(test_df, transform=eval_tf),
-        batch_size=batch_size, shuffle=False, num_workers=num_workers, pin_memory=pin,
+        batch_size=batch_size, shuffle=False, num_workers=num_workers, pin_memory=pin, persistent_workers=kalici,
     )
     return train_loader, valid_loader, test_loader, train_df, valid_df, test_df
