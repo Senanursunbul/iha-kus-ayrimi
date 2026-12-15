@@ -1,0 +1,6 @@
+model,model_adi,accuracy_mean,accuracy_std,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std,roc_auc_mean,roc_auc_std,far_mean,far_std
+hog_svm,HOG+SVM,0.482,0.1515,0.4186,0.265,0.1945,0.2053,0.1928,0.1124,0.4992,0.099,0.1915,0.1508
+sifirdan_cnn,Sıfırdan CNN,0.5034,0.0791,0.4313,0.2768,0.3397,0.1715,0.3451,0.1334,0.5464,0.1007,0.3322,0.0452
+mobilenet_v3,MobileNetV3,0.6218,0.1736,0.6821,0.1702,0.2687,0.0505,0.3814,0.0596,0.7117,0.0418,0.0899,0.0224
+efficientnet_b0,EfficientNet-B0,0.5808,0.1449,0.5943,0.2747,0.2404,0.0968,0.3165,0.0764,0.6575,0.0572,0.1129,0.0576
+resnet50,ResNet-50,0.5665,0.1689,0.5942,0.2555,0.2026,0.0983,0.2719,0.0636,0.6552,0.0497,0.1049,0.0639

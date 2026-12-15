@@ -1,0 +1,44 @@
+{
+  "lodo_mobilenet_boyut_analizi": {
+    "8–16 px (Çok küçük)": {
+      "n_kus": 1724,
+      "n_iha": 1636,
+      "far_pct": 8.82,
+      "fnr_pct": 82.82
+    },
+    "16–32 px (Küçük)": {
+      "n_kus": 3361,
+      "n_iha": 2543,
+      "far_pct": 11.13,
+      "fnr_pct": 86.32
+    },
+    "32–64 px (Orta)": {
+      "n_kus": 3764,
+      "n_iha": 3084,
+      "far_pct": 11.88,
+      "fnr_pct": 74.32
+    },
+    "64+ px (Büyük)": {
+      "n_kus": 7367,
+      "n_iha": 1365,
+      "far_pct": 6.49,
+      "fnr_pct": 55.82
+    }
+  },
+  "lodo_mobilenet_fp_vs_tn_gorsel_kosullar": {
+    "FP_yanlis_alarm": {
+      "n": 400,
+      "ort_parlaklik": 0.4789,
+      "ort_kontrast": 0.1507,
+      "ort_beyaz_oran": 0.0998,
+      "medyan_netlik_laplacian": 9.58
+    },
+    "TN_dogru_kus": {
+      "n": 400,
+      "ort_parlaklik": 0.5755,
+      "ort_kontrast": 0.1768,
+      "ort_beyaz_oran": 0.0599,
+      "medyan_netlik_laplacian": 20.64
+    }
+  }
+}
