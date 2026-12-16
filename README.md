@@ -106,4 +106,11 @@ python src/egit_genelleme_iyilestirme.py --duzen lodo_vs2 --epoch 15 --batch_siz
 | **EfficientNet-B0** | %58,08 | 0,3165 | 0,6575 | %11,29 |
 | **ResNet-50** | %56,65 | 0,2719 | 0,6552 | %10,49 |
 
-* **Genelleme İyileştirme (LODO-VS2):** `MobileNetV3-Large` üzerinde bulanıklık (`GaussianBlur`), ölçek/kırpma (`RandomResizedCrop`) ve `label_smoothing=0.1` ile yanlış alarm oranı **%10,46 → %7,67’ye (%26,7 azalma)** düşürülmüştür.
+### Alan-Genelleme İyileştirme Deneyi (MobileNetV3 vs. MobileNetV3-DG)
+*Eğitime `GaussianBlur`, `RandomResizedCrop`, `RandomGrayscale`, `RandomErasing` ve `LabelSmoothing=0.1` eklenmiştir.*
+
+| LODO Katı | Standart Acc / F1 / FAR | İyileştirilmiş (DG) Acc / F1 / FAR | Temel Etki |
+| :--- | :---: | :---: | :--- |
+| **LODO — VS1** | %44,88 / 0,4221 / %10,11 | **%45,12** / 0,4188 / **%7,96** | Yanlış alarm **%21,3 azaldı**, Precision %90,0’a çıktı |
+| **LODO — VS2** | %62,05 / 0,3130 / %10,46 | **%63,11** / 0,3035 / **%7,67** | Yanlış alarm **%26,7 azaldı**, Precision +5,7 puan |
+| **LODO — VS3** | %79,60 / 0,4092 / %6,41 | %74,82 / **0,4249** / %15,46 | Recall **%31,4 → %41,3** (+9,9 puan), F1 arttı (FAR–Recall ödünleşimi) |
